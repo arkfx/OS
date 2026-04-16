@@ -2,3 +2,7 @@
 *.vhdx
 *.avhdx
 *.md
+*.csv
+*.json
+.venv/
+*.png
